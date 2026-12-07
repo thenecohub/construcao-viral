@@ -246,3 +246,7 @@ Criou um vídeo com esta skill, encontrou um problema ou tem uma ideia de melhor
 
 - **X (Twitter):** siga **[@TheNecoHub](https://x.com/TheNecoHub)** para novas skills, vídeos e bastidores.
 - **Comunidade gratuita no WhatsApp:** **[entre aqui](https://chat.whatsapp.com/CvXq8Y0DXHW9iqyyGOZlam)**. São mais de 300 pessoas compartilhando tudo sobre IA, geração de vídeo, prompts e skills.
+
+## Licença
+
+Distribuído sob a licença [MIT](LICENSE): use, modifique e compartilhe à vontade, mantendo o aviso de copyright. A licença cobre as skills e o `montar.py`. Músicas, sons e vídeos que você usar com a skill seguem as licenças deles.

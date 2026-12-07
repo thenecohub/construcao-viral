@@ -1,5 +1,6 @@
 {
   "name": "construcao-viral",
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Transforma a foto de um imóvel pronto num timelapse de construção feito com IA no Google Flow, montado no ffmpeg e exportado em 9:16 com mais de 60 segundos."
 }
